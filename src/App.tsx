@@ -151,11 +151,11 @@ export default function App() {
               <div>
                 <div className="flex items-center gap-2">
                   <span className="text-[10px] uppercase font-extrabold tracking-widest text-[#D1A153] bg-amber-500/10 px-1.5 py-0.5 rounded border border-amber-500/20">
-                    UNISA Partnered Curriculum
+                    School of Computing
                   </span>
                 </div>
-                <h1 className="text-lg font-bold tracking-tight mt-0.5">University of South Africa</h1>
-                <p className="text-xs text-slate-300">Department of Artificial Intelligence & Computer Science</p>
+                <h1 className="text-lg font-bold tracking-tight mt-0.5">Tai Solarin Federal University of Education</h1>
+                <p className="text-xs text-slate-300">Department of Computer Science / Artificial Intelligence • Ijagun, Ijebu-Ode</p>
               </div>
             </div>
 
@@ -206,7 +206,7 @@ export default function App() {
               </div>
               <div>
                 <span className="text-slate-400 block uppercase tracking-wider text-[9px] font-bold">Affiliation</span>
-                <span className="font-semibold text-white text-xs mt-0.5 block">NUC & SAQA Standard</span>
+                <span className="font-semibold text-white text-xs mt-0.5 block">NUC Vetted & Accredited</span>
               </div>
             </div>
           </div>
@@ -496,7 +496,7 @@ export default function App() {
                           required
                           value={studentEmail}
                           onChange={(e) => setStudentEmail(e.target.value)}
-                          placeholder="j.doe@student.unisa.ac.za"
+                          placeholder="j.doe@student.tasued.edu.ng"
                           className="w-full bg-slate-50 border border-slate-200 rounded px-3 py-1.5 text-xs outline-none focus:ring-1 focus:ring-[#0F2942]"
                         />
                       </div>
@@ -559,29 +559,29 @@ export default function App() {
             <div>
               <h5 className="text-white font-bold mb-3 uppercase tracking-wider text-[11px]">Academic Office Location</h5>
               <p className="leading-relaxed">
-                Department of Artificial Intelligence & Computer Science<br />
-                Preller Street, Muckleneuk Ridge<br />
-                City of Tshwane, South Africa
+                School of Computing<br />
+                Tai Solarin Federal University of Education<br />
+                Ijagun, Ijebu-Ode, Ogun State, Nigeria
               </p>
             </div>
             <div>
               <h5 className="text-white font-bold mb-3 uppercase tracking-wider text-[11px]">Registrar Communications</h5>
               <p className="leading-relaxed">
-                General Enquiries: <span className="text-white">infos@unisa.ac.za</span><br />
-                Admissions Hotline: <span className="text-white">+27 (0) 12 429 3111</span><br />
+                General Enquiries: <span className="text-white">info@tasued.edu.ng</span><br />
+                Admissions Hotline: <span className="text-white">+234 (0) 803 351 2222</span><br />
                 Academic Advising hours: Mon–Fri, 08:00 to 16:00
               </p>
             </div>
             <div>
               <h5 className="text-white font-bold mb-3 uppercase tracking-wider text-[11px]">Quality Guarantee</h5>
               <p className="leading-relaxed">
-                Our Bachelor of Science in Artificial Intelligence meets SAQA guidelines and is accredited by the Higher Education Quality Committee (HEQC). All qualifications listed are strictly vetted.
+                Our Bachelor of Science in Artificial Intelligence meets NUC benchmarks and guidelines, and is fully accredited by the National Universities Commission (NUC), Nigeria.
               </p>
             </div>
           </div>
           <div className="border-t border-slate-800 mt-8 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px]">
             <span>
-              &copy; 2026 University of South Africa. All Rights Reserved. Co-designed matching curriculum specifications.
+              &copy; 2026 Tai Solarin Federal University of Education (TASUED). All Rights Reserved.
             </span>
             <div className="flex gap-4">
               <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>

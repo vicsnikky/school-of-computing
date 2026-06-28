@@ -260,7 +260,7 @@ export default function GraduationPlanner() {
           </div>
 
           <div className="mt-8 border-t border-slate-200 pt-4 text-[10px] text-slate-400 italic">
-            * Minimum requirements conform to standard South African university AI curriculum regulations under the Departmental Council approvals.
+            * Minimum requirements conform to standard Nigerian university curriculum regulations under the TASUED Senate and Departmental Council approvals.
           </div>
         </div>
       </div>

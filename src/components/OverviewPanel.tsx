@@ -5,6 +5,7 @@ import { ADMISSION_REQUIREMENTS, PROGRAMME_DURATION } from '../data';
 
 export default function OverviewPanel() {
   const [testStream, setTestStream] = useState<'4-Year' | '3-Year'>('4-Year');
+  const [showApplyInfo, setShowApplyInfo] = useState(false);
   
   // 4-year state
   const [utmeScore, setUtmeScore] = useState<string>('240');
@@ -266,15 +267,32 @@ export default function OverviewPanel() {
             )}
           </div>
 
-          <div className="mt-5 text-center">
+          <div className="mt-5 space-y-3 text-center">
             <button
-              onClick={() => alert("Application process is fully offline/centralised. Please proceed to the official University admissions portal with your credentials.")}
-              className="w-full bg-indigo-900 hover:bg-indigo-950 text-white font-bold text-xs py-2 px-4 rounded transition-colors flex items-center justify-center gap-1.5"
+              id="apply-portal-btn"
+              onClick={() => setShowApplyInfo(!showApplyInfo)}
+              className="w-full bg-indigo-900 hover:bg-indigo-950 text-white font-bold text-xs py-2.5 px-4 rounded transition-colors flex items-center justify-center gap-1.5 shadow"
             >
               <FileText className="w-4 h-4 text-amber-400" />
               Apply via Admissions Portal
-              <ArrowRight className="w-3.5 h-3.5" />
+              <ArrowRight className={`w-3.5 h-3.5 transition-transform ${showApplyInfo ? 'rotate-90' : ''}`} />
             </button>
+
+            {showApplyInfo && (
+              <motion.div 
+                initial={{ opacity: 0, y: -5 }}
+                animate={{ opacity: 1, y: 0 }}
+                className="bg-slate-50 border border-slate-200 text-slate-700 rounded p-4 text-left text-xs space-y-2 mt-2"
+              >
+                <div className="font-bold text-slate-800">TASUED Admissions Procedure:</div>
+                <p className="leading-relaxed">
+                  Admission process is fully offline and centralized. Please proceed with your credentials (UTME/Direct Entry transcripts) to the official Tai Solarin Federal University of Education registry or admission portal.
+                </p>
+                <p className="leading-relaxed text-[11px] text-slate-500 italic">
+                  * Verify your course combination carefully to avoid registration delays.
+                </p>
+              </motion.div>
+            )}
           </div>
         </div>
       </div>

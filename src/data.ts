@@ -72,7 +72,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Data Communication and Networks Security)",
     isFullTime: true,
-    email: "aa.owoade@unisa.ac.za"
+    email: "aa.owoade@tasued.edu.ng"
   },
   {
     id: 2,
@@ -87,7 +87,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Systems Engineering and Information Systems)",
     isFullTime: true,
-    email: "ob.alaba@unisa.ac.za"
+    email: "ob.alaba@tasued.edu.ng"
   },
   {
     id: 3,
@@ -102,7 +102,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Health Informatics and Software Engineering)",
     isFullTime: false,
-    email: "pa.idowu@unisa.ac.za"
+    email: "pa.idowu@tasued.edu.ng"
   },
   {
     id: 4,
@@ -117,7 +117,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Cybersecurity)",
     isFullTime: false,
-    email: "jo.okesola@unisa.ac.za"
+    email: "jo.okesola@tasued.edu.ng"
   },
   {
     id: 5,
@@ -131,7 +131,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Information Systems)",
     isFullTime: true,
-    email: "ao.adenubi@unisa.ac.za"
+    email: "ao.adenubi@tasued.edu.ng"
   },
   {
     id: 6,
@@ -147,7 +147,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Artificial Intelligence)",
     isFullTime: true,
-    email: "go.odulaja@unisa.ac.za"
+    email: "go.odulaja@tasued.edu.ng"
   },
   {
     id: 7,
@@ -163,7 +163,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Data Communication and Network",
     isFullTime: true,
-    email: "aa.omilabu@unisa.ac.za"
+    email: "aa.omilabu@tasued.edu.ng"
   },
   {
     id: 8,
@@ -178,7 +178,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Software Engineering)",
     isFullTime: true,
-    email: "oo.olusanya@unisa.ac.za"
+    email: "oo.olusanya@tasued.edu.ng"
   },
   {
     id: 9,
@@ -192,7 +192,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Neural Network and Applications)",
     isFullTime: true,
-    email: "ol.usman@unisa.ac.za"
+    email: "ol.usman@tasued.edu.ng"
   },
   {
     id: 10,
@@ -207,7 +207,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Artificial Intelligence)",
     isFullTime: true,
-    email: "go.ogunsanwo@unisa.ac.za"
+    email: "go.ogunsanwo@tasued.edu.ng"
   },
   {
     id: 11,
@@ -222,7 +222,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (E-Learning)",
     isFullTime: true,
-    email: "bl.abimbola@unisa.ac.za"
+    email: "bl.abimbola@tasued.edu.ng"
   },
   {
     id: 12,
@@ -236,7 +236,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Software Engineering)",
     isFullTime: true,
-    email: "ob.adedeji@unisa.ac.za"
+    email: "ob.adedeji@tasued.edu.ng"
   },
   {
     id: 13,
@@ -250,7 +250,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Information Systems)",
     isFullTime: true,
-    email: "as.ogunbanwo@unisa.ac.za"
+    email: "as.ogunbanwo@tasued.edu.ng"
   },
   {
     id: 14,
@@ -264,7 +264,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Software Engineering and Health Informatics)",
     isFullTime: true,
-    email: "oa.arowolo@unisa.ac.za"
+    email: "oa.arowolo@tasued.edu.ng"
   },
   {
     id: 15,
@@ -278,7 +278,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Sentiment Analysis & Data Science)",
     isFullTime: true,
-    email: "ao.adebare@unisa.ac.za"
+    email: "ao.adebare@tasued.edu.ng"
   },
   {
     id: 16,
@@ -291,7 +291,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Data Science and Health Informatics",
     isFullTime: true,
-    email: "oj.adeyemi@unisa.ac.za"
+    email: "oj.adeyemi@tasued.edu.ng"
   },
   {
     id: 17,
@@ -304,7 +304,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Artificial Intelligence and Health Informatics)",
     isFullTime: true,
-    email: "so.shosanya@unisa.ac.za"
+    email: "so.shosanya@tasued.edu.ng"
   },
   {
     id: 18,
@@ -317,7 +317,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Cybersecurity and Data Science)",
     isFullTime: true,
-    email: "oo.ogunbanjo@unisa.ac.za"
+    email: "oo.ogunbanjo@tasued.edu.ng"
   },
   {
     id: 19,
@@ -330,7 +330,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Artificial Intelligence)",
     isFullTime: true,
-    email: "ma.kareem@unisa.ac.za"
+    email: "ma.kareem@tasued.edu.ng"
   },
   {
     id: 20,
@@ -343,7 +343,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Artificial Intelligence and Cybersecurity)",
     isFullTime: true,
-    email: "od.akanbi@unisa.ac.za"
+    email: "od.akanbi@tasued.edu.ng"
   },
   {
     id: 21,
@@ -356,7 +356,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Artificial Intelligence & Data Science)",
     isFullTime: true,
-    email: "do.akinwande@unisa.ac.za"
+    email: "do.akinwande@tasued.edu.ng"
   },
   {
     id: 22,
@@ -369,7 +369,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Artificial Intelligence)",
     isFullTime: true,
-    email: "td.okunola@unisa.ac.za"
+    email: "td.okunola@tasued.edu.ng"
   },
   {
     id: 23,
@@ -381,7 +381,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Software Engineering)",
     isFullTime: true,
-    email: "nr.hammed@unisa.ac.za"
+    email: "nr.hammed@tasued.edu.ng"
   },
   {
     id: 24,
@@ -393,7 +393,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Artificial Intelligence and Science)",
     isFullTime: true,
-    email: "ob.bello@unisa.ac.za"
+    email: "ob.bello@tasued.edu.ng"
   },
   {
     id: 25,
@@ -405,7 +405,7 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Artificial Intelligence)",
     isFullTime: true,
-    email: "ba.fasasi@unisa.ac.za"
+    email: "ba.fasasi@tasued.edu.ng"
   },
   {
     id: 26,
@@ -417,6 +417,6 @@ export const ACADEMIC_STAFF: StaffMember[] = [
     ],
     specialisation: "Computer Science (Data Communication & Networks / Artificial Intelligence)",
     isFullTime: true,
-    email: "oh.ettu@unisa.ac.za"
+    email: "oh.ettu@tasued.edu.ng"
   }
 ];
