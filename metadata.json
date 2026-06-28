@@ -1,0 +1,6 @@
+{
+  "name": "Artificial Intelligence Departmental Portal",
+  "description": "Academic portal for the Bachelor of Science in Artificial Intelligence, including admission and graduation requirements, an interactive requirement tracker, and a searchable academic staff directory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
